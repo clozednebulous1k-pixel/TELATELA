@@ -34,6 +34,8 @@
   const form = document.getElementById("projectForm");
   const confirmationView = document.getElementById("confirmationView");
   const typeInputs = Array.from(document.querySelectorAll('input[name="projectType"]'));
+  const budgetInputs = Array.from(document.querySelectorAll('input[name="projectBudget"]'));
+
   const blueprintCanvas = document.getElementById("blueprintCanvas");
   const blueprintSvgs = {
     site: document.querySelector(".blueprint-site"),
@@ -42,6 +44,7 @@
   };
   const blueprintTitle = document.getElementById("blueprintTitle");
   const blueprintDesc = document.getElementById("blueprintDesc");
+  const blueprintBudget = document.getElementById("blueprintBudget");
 
   const detailsInput = document.getElementById("projectDetails");
   const charCount = document.getElementById("charCount");
@@ -50,12 +53,14 @@
 
   const errors = {
     projectType: document.getElementById("projectTypeError"),
+    projectBudget: document.getElementById("projectBudgetError"),
     projectDetails: document.getElementById("projectDetailsError"),
     clientName: document.getElementById("clientNameError"),
     clientWhatsapp: document.getElementById("clientWhatsappError")
   };
 
   const summaryType = document.getElementById("summaryType");
+  const summaryBudget = document.getElementById("summaryBudget");
   const summaryDetails = document.getElementById("summaryDetails");
   const summaryName = document.getElementById("summaryName");
   const summaryWhatsapp = document.getElementById("summaryWhatsapp");
@@ -65,6 +70,11 @@
 
   function getSelectedProjectType() {
     const checked = typeInputs.find((input) => input.checked);
+    return checked ? checked.value : "";
+  }
+
+  function getSelectedBudget() {
+    const checked = budgetInputs.find((input) => input.checked);
     return checked ? checked.value : "";
   }
 
@@ -85,9 +95,16 @@
     detailsInput.placeholder = config.placeholder;
   }
 
+  function updateBudgetPreview(budgetValue) {
+    if (!blueprintBudget) return;
+    blueprintBudget.textContent =
+      budgetValue === "Ainda não defini — quero uma estimativa"
+        ? "A combinar"
+        : budgetValue;
+  }
+
   function normalizeBrazilianDigits(rawValue) {
     let digits = rawValue.replace(/\D/g, "");
-    // Remove prefixo internacional 55 se a pessoa colar +55...
     if (digits.length > 11 && digits.startsWith("55")) {
       digits = digits.slice(2);
     }
@@ -143,6 +160,14 @@
       clearError("projectType", null);
     }
 
+    const projectBudget = getSelectedBudget();
+    if (!projectBudget) {
+      showError("projectBudget", null, "Selecione uma faixa aproximada de orçamento.");
+      firstInvalid = firstInvalid || budgetInputs[0];
+    } else {
+      clearError("projectBudget", null);
+    }
+
     const details = detailsInput.value.trim();
     if (details.length < 10) {
       showError(
@@ -192,6 +217,7 @@
     return {
       projectType,
       projectTypeLabel: PROJECT_CONFIG[projectType].label,
+      projectBudget,
       details,
       clientName,
       whatsappFormatted: "+55 " + formatBrazilianPhone(phoneDigits),
@@ -202,19 +228,17 @@
 
   function buildWhatsAppUrl(payload) {
     const message = [
-      "Olá! Acabei de enviar um pedido de projeto pelo formulário:",
+      "Olá! Gostaria de solicitar um orçamento:",
       "",
-      "Tipo: " + payload.projectTypeLabel,
+      "Projeto: " + payload.projectTypeLabel,
+      "Orçamento aproximado: " + payload.projectBudget,
+      "Sobre a ideia: " + payload.details,
       "Nome: " + payload.clientName,
-      "WhatsApp: " + payload.whatsappFormatted,
-      "Detalhes: " + payload.details
+      "WhatsApp: " + payload.whatsappFormatted
     ].join("\n");
 
     const encoded = encodeURIComponent(message);
-    if (STUDIO_WHATSAPP_NUMBER) {
-      return "https://wa.me/" + STUDIO_WHATSAPP_NUMBER + "?text=" + encoded;
-    }
-    return "https://wa.me/?text=" + encoded;
+    return "https://wa.me/" + STUDIO_WHATSAPP_NUMBER + "?text=" + encoded;
   }
 
   function saveSubmissionLocally(payload) {
@@ -223,7 +247,7 @@
       existing.unshift(payload);
       localStorage.setItem("prumo_solicitacoes", JSON.stringify(existing.slice(0, 20)));
     } catch (_) {
-      // Storage indisponível (ex.: modo privado restrito) — segue normalmente
+      // Storage indisponível — segue normalmente
     }
   }
 
@@ -232,6 +256,13 @@
     input.addEventListener("change", () => {
       updateProjectContext(input.value);
       clearError("projectType", null);
+    });
+  });
+
+  budgetInputs.forEach((input) => {
+    input.addEventListener("change", () => {
+      updateBudgetPreview(input.value);
+      clearError("projectBudget", null);
     });
   });
 
@@ -263,38 +294,35 @@
 
     saveSubmissionLocally(payload);
 
+    const whatsappUrl = buildWhatsAppUrl(payload);
+
     summaryType.textContent = payload.projectTypeLabel;
+    summaryBudget.textContent = payload.projectBudget;
     summaryDetails.textContent = payload.details;
     summaryName.textContent = payload.clientName;
     summaryWhatsapp.textContent = payload.whatsappFormatted;
     confirmationLead.textContent =
-      "Recebemos sua solicitação, " +
+      "Tudo pronto, " +
       payload.clientName.split(" ")[0] +
-      ". Vamos chamar você no WhatsApp " +
-      payload.whatsappFormatted +
-      " em até 1 dia útil.";
+      ". Se o WhatsApp não abriu automaticamente, toque no botão abaixo para enviar seu pedido direto.";
 
-    whatsappDirectLink.href = buildWhatsAppUrl(payload);
+    whatsappDirectLink.href = whatsappUrl;
 
     form.hidden = true;
     confirmationView.hidden = false;
     confirmationView.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+    // Abre o WhatsApp direto com todas as informações preenchidas
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   });
 
   newRequestBtn.addEventListener("click", () => {
-    form.reset();
-    charCount.textContent = "0 / 1000";
-    updateProjectContext("site");
-    clearError("projectType", null);
-    clearError("projectDetails", detailsInput);
-    clearError("clientName", nameInput);
-    clearError("clientWhatsapp", whatsappInput);
-
     confirmationView.hidden = true;
     form.hidden = false;
-    detailsInput.focus();
+    form.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
-  // Inicializa contexto do tipo selecionado por padrão
+  // Inicializa contexto padrão
   updateProjectContext(getSelectedProjectType() || "site");
+  updateBudgetPreview(getSelectedBudget() || "Até R$ 1.500");
 })();

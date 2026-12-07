@@ -53,7 +53,7 @@ body {
 .page-shell {
   min-height: 100vh;
   display: grid;
-  grid-template-columns: minmax(340px, 43%) 1fr;
+  grid-template-columns: minmax(340px, 42%) 1fr;
 }
 
 /* =========================================================
@@ -63,10 +63,9 @@ body {
   position: relative;
   display: flex;
   justify-content: center;
-  padding: 2.75rem clamp(1.75rem, 3.8vw, 3.5rem);
+  padding: 2.5rem clamp(1.75rem, 3.8vw, 3.5rem);
   color: var(--ink-on-cobalt);
   background-color: var(--cobalt);
-  /* Subtle architectural blueprint grid — intentional texture, zero gradient wash */
   background-image:
     linear-gradient(to right, rgba(255, 255, 255, 0.065) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.065) 1px, transparent 1px);
@@ -80,13 +79,13 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 2.25rem;
+  gap: 2rem;
 }
 
 .studio-top {
   display: flex;
   flex-direction: column;
-  gap: 2.75rem;
+  gap: 2.25rem;
 }
 
 .brand {
@@ -120,9 +119,9 @@ body {
 }
 
 .studio-intro h1 {
-  margin: 0 0 1rem;
+  margin: 0 0 0.85rem;
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.1vw, 3rem);
+  font-size: clamp(2.1rem, 3vw, 2.9rem);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.03em;
@@ -131,17 +130,17 @@ body {
 
 .studio-lead {
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.985rem;
   line-height: 1.6;
   color: var(--ink-on-cobalt-muted);
 }
 
-/* Blueprint Interactive Stage — the single memorable visual focus */
+/* Blueprint Interactive Stage */
 .blueprint-stage {
   display: flex;
   flex-direction: column;
-  gap: 1.15rem;
-  padding: 1.5rem;
+  gap: 1.1rem;
+  padding: 1.4rem;
   background-color: rgba(11, 37, 105, 0.28);
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: var(--radius-md);
@@ -171,12 +170,21 @@ body {
 }
 
 .blueprint-caption {
-  padding-top: 1rem;
+  padding-top: 0.95rem;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 
+.blueprint-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
 .blueprint-title {
-  margin: 0 0 0.3rem;
+  margin: 0;
   font-family: var(--font-display);
   font-size: 1.125rem;
   font-weight: 600;
@@ -184,16 +192,26 @@ body {
   color: #FFFFFF;
 }
 
+.blueprint-budget {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  padding: 0.18rem 0.65rem;
+}
+
 .blueprint-desc {
   margin: 0;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   line-height: 1.5;
   color: var(--ink-on-cobalt-muted);
   max-width: 46ch;
 }
 
 .studio-footer {
-  padding-top: 1.25rem;
+  padding-top: 1.15rem;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 
@@ -212,7 +230,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2.75rem clamp(1.5rem, 5vw, 4.5rem);
+  padding: 2.25rem clamp(1.25rem, 4.5vw, 4.25rem);
   background-color: var(--pure-sheet);
 }
 
@@ -221,61 +239,52 @@ body {
   max-width: 580px;
 }
 
-.form-header {
-  margin-bottom: 2rem;
-}
-
-.form-header h2 {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-display);
-  font-size: clamp(1.65rem, 2.2vw, 2.05rem);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.025em;
-  color: var(--ink-primary);
-}
-
-.form-header p {
-  margin: 0;
-  font-size: 0.975rem;
-  color: var(--ink-secondary);
-  max-width: 54ch;
-}
-
 .brief-form {
   display: flex;
   flex-direction: column;
-  gap: 1.65rem;
+  gap: 1.45rem;
 }
 
 /* Field groups */
 .field-group {
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.5rem;
   margin: 0;
   padding: 0;
   border: 0;
 }
 
+.field-heading {
+  display: block;
+  padding: 0;
+  margin-bottom: 0.85rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.1vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+}
+
 .field-label {
   display: block;
   padding: 0;
-  margin-bottom: 0.15rem;
+  margin-bottom: 0.1rem;
   font-size: 0.9375rem;
   font-weight: 600;
   color: var(--ink-primary);
 }
 
 fieldset.field-group > legend.field-label {
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.6rem;
 }
 
-/* Project Type Selector — crisp border-guided tiles, no SaaS card shadows */
+/* 1. Project Type Buttons (First interactive elements) */
 .type-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem;
+  gap: 0.7rem;
 }
 
 .type-option {
@@ -295,20 +304,20 @@ fieldset.field-group > legend.field-label {
 .type-card {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
+  gap: 0.35rem;
   height: 100%;
-  padding: 0.95rem 1rem;
+  padding: 0.9rem 0.95rem;
   background-color: var(--ice-paper);
   border: 1.5px solid var(--sky-line);
   border-radius: var(--radius-sm);
-  transition: border-color 140ms ease, background-color 140ms ease;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
 }
 
 .type-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .type-name {
@@ -340,8 +349,8 @@ fieldset.field-group > legend.field-label {
 }
 
 .type-hint {
-  font-size: 0.8125rem;
-  line-height: 1.4;
+  font-size: 0.8rem;
+  line-height: 1.38;
   color: var(--ink-secondary);
 }
 
@@ -350,24 +359,87 @@ fieldset.field-group > legend.field-label {
 }
 
 .type-option input:checked + .type-card {
-  background-color: var(--sky-tint);
+  background-color: var(--cobalt);
   border-color: var(--cobalt);
 }
 
 .type-option input:checked + .type-card .type-name {
-  color: var(--cobalt);
+  color: #FFFFFF;
+}
+
+.type-option input:checked + .type-card .type-hint {
+  color: rgba(255, 255, 255, 0.86);
 }
 
 .type-option input:checked + .type-card .type-indicator {
-  border-color: var(--cobalt);
-  background-color: var(--cobalt);
+  border-color: #FFFFFF;
+  background-color: #FFFFFF;
 }
 
 .type-option input:checked + .type-card .type-indicator::after {
+  background-color: var(--cobalt);
   opacity: 1;
 }
 
 .type-option input:focus-visible + .type-card {
+  box-shadow: var(--focus-ring);
+  border-color: var(--cobalt);
+}
+
+/* 2. Budget Range Buttons */
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.budget-option {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+.budget-option-wide {
+  grid-column: 1 / -1;
+}
+
+.budget-option input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+}
+
+.budget-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  background-color: var(--ice-paper);
+  border: 1.5px solid var(--sky-line);
+  border-radius: var(--radius-sm);
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.budget-option:hover .budget-btn {
+  border-color: #82A6EB;
+}
+
+.budget-option input:checked + .budget-btn {
+  background-color: var(--sky-tint);
+  border-color: var(--cobalt);
+  color: var(--cobalt);
+  font-weight: 600;
+}
+
+.budget-option input:focus-visible + .budget-btn {
   box-shadow: var(--focus-ring);
   border-color: var(--cobalt);
 }
@@ -384,13 +456,13 @@ textarea {
   background-color: var(--pure-sheet);
   border: 1.5px solid var(--sky-line);
   border-radius: var(--radius-sm);
-  padding: 0.78rem 0.95rem;
+  padding: 0.74rem 0.9rem;
   transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
 }
 
 textarea {
   resize: vertical;
-  min-height: 112px;
+  min-height: 92px;
 }
 
 input::placeholder,
@@ -424,18 +496,18 @@ textarea:focus {
   font-variant-numeric: tabular-nums;
 }
 
-/* Divider rule between project description and contact details */
+/* Divider rule between project brief and contact details */
 .section-rule {
   border: 0;
   border-top: 1px solid var(--sky-line);
-  margin: 0.15rem 0;
+  margin: 0.1rem 0;
 }
 
 /* Contact block (Nome + WhatsApp) */
 .contact-block {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 0.9rem;
 }
 
 .contact-heading {
@@ -450,7 +522,7 @@ textarea:focus {
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 0.9rem;
 }
 
 .phone-input-wrap {
@@ -462,7 +534,7 @@ textarea:focus {
 .phone-prefix {
   display: inline-flex;
   align-items: center;
-  padding: 0 0.8rem;
+  padding: 0 0.75rem;
   font-size: 0.9375rem;
   font-weight: 500;
   color: var(--ink-secondary);
@@ -510,8 +582,8 @@ textarea:focus {
 .form-actions {
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
-  margin-top: 0.25rem;
+  gap: 0.6rem;
+  margin-top: 0.15rem;
 }
 
 .btn-primary,
@@ -519,6 +591,7 @@ textarea:focus {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.6rem;
   font-family: var(--font-body);
   font-size: 0.96875rem;
   font-weight: 600;
@@ -528,6 +601,10 @@ textarea:focus {
   padding: 0.95rem 1.4rem;
   cursor: pointer;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.btn-icon {
+  flex-shrink: 0;
 }
 
 .btn-primary {
@@ -581,7 +658,7 @@ textarea:focus {
 .confirmation-view {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1.2rem;
 }
 
 .confirmation-view[hidden] {
@@ -603,7 +680,7 @@ textarea:focus {
 .confirmation-view h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.65rem, 2.2vw, 2rem);
+  font-size: clamp(1.6rem, 2.2vw, 1.95rem);
   font-weight: 700;
   letter-spacing: -0.025em;
   color: var(--ink-primary);
@@ -616,24 +693,24 @@ textarea:focus {
 }
 
 .summary-list {
-  margin: 0.25rem 0;
-  padding: 1.25rem 1.35rem;
+  margin: 0.2rem 0;
+  padding: 1.15rem 1.25rem;
   background-color: var(--ice-paper);
   border: 1.5px solid var(--sky-line);
   border-radius: var(--radius-sm);
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 0.8rem;
 }
 
 .summary-row {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.18rem;
 }
 
 .summary-row + .summary-row {
-  padding-top: 0.85rem;
+  padding-top: 0.75rem;
   border-top: 1px solid var(--sky-line);
 }
 
@@ -658,68 +735,86 @@ textarea:focus {
 }
 
 /* =========================================================
-   Responsive Design
+   Responsive Design — Botões em primeiro lugar no mobile
    ========================================================= */
 @media (max-width: 980px) {
   .page-shell {
     grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
   }
 
+  /* Barra azul enxuta no topo para que os botões apareçam logo no início da tela */
   .studio-panel {
-    padding: 1.75rem 1.5rem 2rem;
+    padding: 0.95rem 1.25rem;
     border-right: 0;
     border-bottom: 1px solid rgba(11, 37, 105, 0.14);
   }
 
   .studio-inner {
     max-width: 580px;
-    gap: 1.5rem;
+    gap: 0;
   }
 
   .studio-top {
-    gap: 1.25rem;
-  }
-
-  .blueprint-stage {
     flex-direction: row;
     align-items: center;
-    padding: 1rem 1.15rem;
-    gap: 1.15rem;
+    justify-content: space-between;
+    gap: 1rem;
   }
 
-  .blueprint-canvas {
-    width: 140px;
-    flex-shrink: 0;
-  }
-
-  .blueprint-caption {
-    padding-top: 0;
-    border-top: 0;
-  }
-
+  .studio-intro,
+  .blueprint-stage,
   .studio-footer {
     display: none;
   }
 
   .form-panel {
-    padding: 2.25rem 1.5rem 3rem;
+    align-items: flex-start;
+    padding: 1.35rem 1.15rem 2.5rem;
   }
 }
 
 @media (max-width: 600px) {
-  .blueprint-stage {
-    flex-direction: column;
-    align-items: stretch;
+  .field-heading {
+    font-size: 1.375rem;
+    margin-bottom: 0.7rem;
   }
 
-  .blueprint-canvas {
-    width: 100%;
-    max-width: 240px;
-    margin-inline: auto;
-  }
-
+  /* Mantém os 3 botões lado a lado em primeiro lugar no mobile */
   .type-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .type-card {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0.85rem 0.5rem;
+  }
+
+  .type-top {
+    justify-content: center;
+    gap: 0.35rem;
+  }
+
+  .type-name {
+    font-size: 0.96875rem;
+  }
+
+  .type-indicator,
+  .type-hint {
+    display: none;
+  }
+
+  .budget-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .budget-btn {
+    font-size: 0.84375rem;
+    padding: 0.6rem 0.5rem;
   }
 
   .contact-grid {
@@ -728,7 +823,7 @@ textarea:focus {
 
   .field-meta {
     flex-direction: column;
-    gap: 0.25rem;
+    gap: 0.2rem;
   }
 }
 

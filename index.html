@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prumo — Conte o que você quer criar</title>
-  <meta name="description" content="Formulário para solicitar a criação de um site, sistema ou software sob medida e receber contato pelo WhatsApp.">
+  <title>Prumo — Peça seu orçamento pelo WhatsApp</title>
+  <meta name="description" content="Escolha se quer criar um site, sistema ou software, informe o orçamento estimado e chame direto no WhatsApp.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 </head>
 <body>
   <div class="page-shell">
-    <!-- Coluna esquerda: painel arquitetônico azul cobalto -->
+    <!-- Coluna esquerda (desktop) / Barra superior compacta (mobile) -->
     <aside class="studio-panel" aria-label="Apresentação do estúdio">
       <div class="studio-inner">
         <div class="studio-top">
@@ -28,12 +28,12 @@
           <div class="studio-intro">
             <h1>Do rascunho ao produto no ar.</h1>
             <p class="studio-lead">
-              Escolha o formato do projeto, conte sua necessidade em poucas linhas e deixe seu WhatsApp. Nossa equipe analisa o escopo e retorna com os próximos passos.
+              Escolha o que deseja criar, selecione uma faixa aproximada de orçamento e envie direto para o nosso WhatsApp.
             </p>
           </div>
         </div>
 
-        <!-- Diagrama blueprint vivo: muda conforme Site, Sistema ou Software -->
+        <!-- Diagrama blueprint vivo (desktop) -->
         <div class="blueprint-stage" aria-live="polite">
           <div class="blueprint-canvas" data-mode="site" id="blueprintCanvas">
             <!-- Blueprint: Site -->
@@ -62,7 +62,6 @@
               <rect x="30" y="78" width="44" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
               <rect x="30" y="96" width="32" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
               <rect x="30" y="114" width="40" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
-              <!-- KPIs -->
               <rect x="106" y="34" width="68" height="44" rx="5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-opacity="0.35"/>
               <rect x="184" y="34" width="68" height="44" rx="5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-opacity="0.35"/>
               <rect x="262" y="34" width="66" height="44" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
@@ -71,7 +70,6 @@
               <rect x="194" y="46" width="28" height="7" rx="2" fill="currentColor" fill-opacity="0.45"/>
               <rect x="194" y="59" width="38" height="10" rx="2" fill="currentColor" fill-opacity="0.85"/>
               <rect x="272" y="48" width="40" height="16" rx="3" fill="#1447E6" fill-opacity="0.85"/>
-              <!-- Tabela operacional -->
               <rect x="106" y="92" width="222" height="84" rx="5" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.5"/>
               <line x1="106" y1="114" x2="328" y2="114" stroke="currentColor" stroke-opacity="0.35"/>
               <line x1="106" y1="136" x2="328" y2="136" stroke="currentColor" stroke-opacity="0.22"/>
@@ -88,31 +86,23 @@
 
             <!-- Blueprint: Software -->
             <svg class="blueprint-svg blueprint-software" viewBox="0 0 360 210" fill="none" aria-hidden="true">
-              <!-- Núcleo / Arquitetura modular -->
               <rect x="22" y="42" width="96" height="126" rx="8" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
               <rect x="34" y="58" width="56" height="9" rx="2" fill="currentColor" fill-opacity="0.85"/>
               <rect x="34" y="76" width="72" height="22" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-opacity="0.4"/>
               <rect x="34" y="106" width="72" height="22" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-opacity="0.4"/>
               <rect x="34" y="136" width="48" height="16" rx="4" fill="#FFFFFF"/>
-
-              <!-- Conectores de integração -->
               <path d="M118 87H164" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
               <path d="M118 117H164" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
               <circle cx="141" cy="117" r="4" fill="#FFFFFF"/>
-
-              <!-- Motor central -->
               <rect x="164" y="62" width="84" height="86" rx="10" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6"/>
               <rect x="182" y="80" width="48" height="10" rx="2" fill="#FFFFFF"/>
               <rect x="182" y="99" width="36" height="8" rx="2" fill="currentColor" fill-opacity="0.6"/>
               <rect x="182" y="114" width="44" height="8" rx="2" fill="currentColor" fill-opacity="0.4"/>
-
-              <!-- Saídas / APIs / Dispositivos -->
               <path d="M248 86H276" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
               <path d="M248 124H276" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
               <rect x="276" y="48" width="62" height="58" rx="7" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.8"/>
               <rect x="288" y="64" width="38" height="8" rx="2" fill="currentColor" fill-opacity="0.75"/>
               <rect x="288" y="80" width="26" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
-
               <rect x="276" y="118" width="62" height="44" rx="7" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.8"/>
               <circle cx="294" cy="140" r="8" fill="currentColor" fill-opacity="0.35"/>
               <rect x="308" y="136" width="20" height="8" rx="2" fill="currentColor" fill-opacity="0.7"/>
@@ -120,7 +110,10 @@
           </div>
 
           <div class="blueprint-caption">
-            <p class="blueprint-title" id="blueprintTitle">Site sob medida</p>
+            <div class="blueprint-meta">
+              <p class="blueprint-title" id="blueprintTitle">Site sob medida</p>
+              <span class="blueprint-budget" id="blueprintBudget">Até R$ 1.500</span>
+            </div>
             <p class="blueprint-desc" id="blueprintDesc">
               Páginas institucionais, landing pages de captação ou vitrines digitais rápidas e prontas para converter visitantes.
             </p>
@@ -128,24 +121,18 @@
         </div>
 
         <footer class="studio-footer">
-          <p>Atendimento direto pelo WhatsApp, sem fila de robôs. Retorno em até 1 dia útil.</p>
+          <p>Ao clicar no botão final, o resumo completo já abre pronto no WhatsApp para atendimento direto.</p>
         </footer>
       </div>
     </aside>
 
-    <!-- Coluna direita: formulário limpo e focado -->
+    <!-- Coluna direita: botões de escolha em primeiro lugar -->
     <main class="form-panel">
       <div class="form-container">
-        <!-- Estado padrão: formulário -->
         <form id="projectForm" class="brief-form" novalidate>
-          <header class="form-header">
-            <h2>Conte o que você quer criar</h2>
-            <p>Preencha as informações abaixo para entendermos sua ideia e entrarmos em contato.</p>
-          </header>
-
-          <!-- Etapa 1: Tipo de projeto -->
+          <!-- 1. Botões em primeiro lugar -->
           <fieldset class="field-group" id="projectTypeGroup">
-            <legend class="field-label">O que você quer criar?</legend>
+            <legend class="field-heading">O que você quer criar?</legend>
             <div class="type-grid" role="radiogroup" aria-label="Tipo de projeto">
               <label class="type-option">
                 <input type="radio" name="projectType" value="site" checked>
@@ -176,26 +163,58 @@
                     <span class="type-name">Software</span>
                     <span class="type-indicator" aria-hidden="true"></span>
                   </span>
-                  <span class="type-hint">Produto digital, aplicativo ou automação sob medida</span>
+                  <span class="type-hint">Produto digital, aplicativo ou automação</span>
                 </span>
               </label>
             </div>
             <p class="field-error" id="projectTypeError" role="alert" hidden></p>
           </fieldset>
 
-          <!-- Etapa 2: Descrição da ideia -->
+          <!-- 2. Orçamento aproximado -->
+          <fieldset class="field-group" id="budgetGroup">
+            <legend class="field-label">Qual orçamento aproximado você pretende investir?</legend>
+            <div class="budget-grid" role="radiogroup" aria-label="Faixa de orçamento aproximado">
+              <label class="budget-option">
+                <input type="radio" name="projectBudget" value="Até R$ 1.500" checked>
+                <span class="budget-btn">Até R$ 1.500</span>
+              </label>
+
+              <label class="budget-option">
+                <input type="radio" name="projectBudget" value="R$ 1.500 a R$ 3.500">
+                <span class="budget-btn">R$ 1.500 a R$ 3.500</span>
+              </label>
+
+              <label class="budget-option">
+                <input type="radio" name="projectBudget" value="R$ 3.500 a R$ 8.000">
+                <span class="budget-btn">R$ 3.500 a R$ 8.000</span>
+              </label>
+
+              <label class="budget-option">
+                <input type="radio" name="projectBudget" value="Acima de R$ 8.000">
+                <span class="budget-btn">Acima de R$ 8.000</span>
+              </label>
+
+              <label class="budget-option budget-option-wide">
+                <input type="radio" name="projectBudget" value="Ainda não defini — quero uma estimativa">
+                <span class="budget-btn">Ainda não defini o valor</span>
+              </label>
+            </div>
+            <p class="field-error" id="projectBudgetError" role="alert" hidden></p>
+          </fieldset>
+
+          <!-- 3. Detalhes da ideia -->
           <div class="field-group">
-            <label class="field-label" for="projectDetails">Sobre o que é o seu projeto?</label>
+            <label class="field-label" for="projectDetails">Conte um pouco sobre a sua ideia</label>
             <textarea
               id="projectDetails"
               name="projectDetails"
-              rows="4"
+              rows="3"
               maxlength="1000"
               placeholder="Ex.: Quero um site para minha clínica odontológica com apresentação dos tratamentos e botão direto para agendamento."
               required
             ></textarea>
             <div class="field-meta">
-              <span class="field-note" id="detailsHint">Não precisa ser técnico — explique com suas palavras o que espera resolver.</span>
+              <span class="field-note">Explique com suas palavras o que você precisa resolver.</span>
               <span class="char-count" id="charCount" aria-live="polite">0 / 1000</span>
             </div>
             <p class="field-error" id="projectDetailsError" role="alert" hidden></p>
@@ -203,9 +222,9 @@
 
           <hr class="section-rule">
 
-          <!-- Etapa 3: Contato no final (Nome + WhatsApp) -->
+          <!-- 4. No final: Nome e WhatsApp para contato -->
           <div class="contact-block">
-            <h3 class="contact-heading">Seus dados para contato</h3>
+            <h2 class="contact-heading">Seus dados para contato</h2>
 
             <div class="contact-grid">
               <div class="field-group">
@@ -242,14 +261,17 @@
           </div>
 
           <div class="form-actions">
-            <button type="submit" class="btn-primary" id="submitBtn">
-              Enviar pedido de contato
+            <button type="submit" class="btn-primary btn-whatsapp" id="submitBtn">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.46 4.44-9.9 9.92-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.45 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" fill="currentColor"/>
+              </svg>
+              <span>Chamar no WhatsApp com meu pedido</span>
             </button>
-            <p class="privacy-note">Usamos seu número apenas para conversar sobre este projeto.</p>
+            <p class="privacy-note">Todas as informações acima já vão montadas na mensagem para você enviar direto.</p>
           </div>
         </form>
 
-        <!-- Estado pós-envio: confirmação clara -->
+        <!-- Confirmação pós-envio com reabertura direta do WhatsApp -->
         <section id="confirmationView" class="confirmation-view" aria-live="polite" hidden>
           <div class="confirmation-badge" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -257,15 +279,19 @@
             </svg>
           </div>
 
-          <h2>Pedido de contato enviado</h2>
+          <h2>Resumo pronto no WhatsApp</h2>
           <p class="confirmation-lead" id="confirmationLead">
-            Recebemos sua solicitação. Vamos chamar você no WhatsApp informado em até 1 dia útil.
+            Se o WhatsApp não abriu automaticamente, toque no botão abaixo para enviar sua mensagem direto para nós.
           </p>
 
           <dl class="summary-list">
             <div class="summary-row">
               <dt>Tipo de projeto</dt>
               <dd id="summaryType">—</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Orçamento aproximado</dt>
+              <dd id="summaryBudget">—</dd>
             </div>
             <div class="summary-row">
               <dt>Resumo da ideia</dt>
@@ -282,11 +308,14 @@
           </dl>
 
           <div class="confirmation-actions">
-            <a id="whatsappDirectLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
-              Enviar resumo pelo WhatsApp agora
+            <a id="whatsappDirectLink" class="btn-primary btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.46 4.44-9.9 9.92-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.45 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" fill="currentColor"/>
+              </svg>
+              <span>Abrir conversa no WhatsApp</span>
             </a>
             <button type="button" class="btn-secondary" id="newRequestBtn">
-              Fazer outra solicitação
+              Editar ou fazer outro pedido
             </button>
           </div>
         </section>
