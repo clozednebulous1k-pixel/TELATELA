@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prumo — Conte o que você quer criar</title>
+  <meta name="description" content="Formulário para solicitar a criação de um site, sistema ou software sob medida e receber contato pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Coluna esquerda: painel arquitetônico azul cobalto -->
+    <aside class="studio-panel" aria-label="Apresentação do estúdio">
+      <div class="studio-inner">
+        <div class="studio-top">
+          <a href="#" class="brand" aria-label="Prumo">
+            <svg class="brand-mark" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="22" height="22" rx="4" stroke="currentColor" stroke-width="2"/>
+              <line x1="13" y1="2" x2="13" y2="17" stroke="currentColor" stroke-width="2"/>
+              <polygon points="13,22 9.5,16.5 16.5,16.5" fill="currentColor"/>
+            </svg>
+            <span class="brand-name">Prumo</span>
+          </a>
+
+          <div class="studio-intro">
+            <h1>Do rascunho ao produto no ar.</h1>
+            <p class="studio-lead">
+              Escolha o formato do projeto, conte sua necessidade em poucas linhas e deixe seu WhatsApp. Nossa equipe analisa o escopo e retorna com os próximos passos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Diagrama blueprint vivo: muda conforme Site, Sistema ou Software -->
+        <div class="blueprint-stage" aria-live="polite">
+          <div class="blueprint-canvas" data-mode="site" id="blueprintCanvas">
+            <!-- Blueprint: Site -->
+            <svg class="blueprint-svg blueprint-site is-active" viewBox="0 0 360 210" fill="none" aria-hidden="true">
+              <rect x="16" y="16" width="328" height="178" rx="8" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
+              <line x1="16" y1="44" x2="344" y2="44" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/>
+              <circle cx="32" cy="30" r="3.5" fill="currentColor" fill-opacity="0.75"/>
+              <circle cx="45" cy="30" r="3.5" fill="currentColor" fill-opacity="0.4"/>
+              <circle cx="58" cy="30" r="3.5" fill="currentColor" fill-opacity="0.4"/>
+              <rect x="96" y="24" width="144" height="12" rx="6" fill="currentColor" fill-opacity="0.14"/>
+              <rect x="34" y="64" width="150" height="20" rx="3" fill="currentColor" fill-opacity="0.9"/>
+              <rect x="34" y="94" width="128" height="9" rx="2" fill="currentColor" fill-opacity="0.38"/>
+              <rect x="34" y="110" width="104" height="9" rx="2" fill="currentColor" fill-opacity="0.28"/>
+              <rect x="34" y="136" width="84" height="28" rx="5" fill="#FFFFFF"/>
+              <rect x="206" y="64" width="120" height="110" rx="6" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4" stroke-opacity="0.65"/>
+              <path d="M222 152L252 114L276 138L296 118L312 152H222Z" fill="currentColor" fill-opacity="0.24"/>
+              <circle cx="294" cy="92" r="10" fill="currentColor" fill-opacity="0.35"/>
+            </svg>
+
+            <!-- Blueprint: Sistema -->
+            <svg class="blueprint-svg blueprint-sistema" viewBox="0 0 360 210" fill="none" aria-hidden="true">
+              <rect x="16" y="16" width="328" height="178" rx="8" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
+              <line x1="88" y1="16" x2="88" y2="194" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/>
+              <rect x="30" y="34" width="44" height="10" rx="2" fill="currentColor" fill-opacity="0.85"/>
+              <rect x="30" y="60" width="38" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
+              <rect x="30" y="78" width="44" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
+              <rect x="30" y="96" width="32" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
+              <rect x="30" y="114" width="40" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
+              <!-- KPIs -->
+              <rect x="106" y="34" width="68" height="44" rx="5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-opacity="0.35"/>
+              <rect x="184" y="34" width="68" height="44" rx="5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-opacity="0.35"/>
+              <rect x="262" y="34" width="66" height="44" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+              <rect x="116" y="46" width="28" height="7" rx="2" fill="currentColor" fill-opacity="0.45"/>
+              <rect x="116" y="59" width="42" height="10" rx="2" fill="currentColor" fill-opacity="0.85"/>
+              <rect x="194" y="46" width="28" height="7" rx="2" fill="currentColor" fill-opacity="0.45"/>
+              <rect x="194" y="59" width="38" height="10" rx="2" fill="currentColor" fill-opacity="0.85"/>
+              <rect x="272" y="48" width="40" height="16" rx="3" fill="#1447E6" fill-opacity="0.85"/>
+              <!-- Tabela operacional -->
+              <rect x="106" y="92" width="222" height="84" rx="5" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.5"/>
+              <line x1="106" y1="114" x2="328" y2="114" stroke="currentColor" stroke-opacity="0.35"/>
+              <line x1="106" y1="136" x2="328" y2="136" stroke="currentColor" stroke-opacity="0.22"/>
+              <line x1="106" y1="156" x2="328" y2="156" stroke="currentColor" stroke-opacity="0.22"/>
+              <rect x="118" y="100" width="52" height="7" rx="2" fill="currentColor" fill-opacity="0.6"/>
+              <rect x="200" y="100" width="44" height="7" rx="2" fill="currentColor" fill-opacity="0.45"/>
+              <rect x="276" y="100" width="36" height="7" rx="2" fill="currentColor" fill-opacity="0.45"/>
+              <rect x="118" y="122" width="68" height="7" rx="2" fill="currentColor" fill-opacity="0.8"/>
+              <rect x="118" y="143" width="56" height="7" rx="2" fill="currentColor" fill-opacity="0.6"/>
+              <rect x="118" y="163" width="76" height="7" rx="2" fill="currentColor" fill-opacity="0.5"/>
+              <rect x="276" y="121" width="36" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.9"/>
+              <rect x="276" y="142" width="36" height="9" rx="4.5" fill="currentColor" fill-opacity="0.35"/>
+            </svg>
+
+            <!-- Blueprint: Software -->
+            <svg class="blueprint-svg blueprint-software" viewBox="0 0 360 210" fill="none" aria-hidden="true">
+              <!-- Núcleo / Arquitetura modular -->
+              <rect x="22" y="42" width="96" height="126" rx="8" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
+              <rect x="34" y="58" width="56" height="9" rx="2" fill="currentColor" fill-opacity="0.85"/>
+              <rect x="34" y="76" width="72" height="22" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-opacity="0.4"/>
+              <rect x="34" y="106" width="72" height="22" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-opacity="0.4"/>
+              <rect x="34" y="136" width="48" height="16" rx="4" fill="#FFFFFF"/>
+
+              <!-- Conectores de integração -->
+              <path d="M118 87H164" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+              <path d="M118 117H164" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
+              <circle cx="141" cy="117" r="4" fill="#FFFFFF"/>
+
+              <!-- Motor central -->
+              <rect x="164" y="62" width="84" height="86" rx="10" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6"/>
+              <rect x="182" y="80" width="48" height="10" rx="2" fill="#FFFFFF"/>
+              <rect x="182" y="99" width="36" height="8" rx="2" fill="currentColor" fill-opacity="0.6"/>
+              <rect x="182" y="114" width="44" height="8" rx="2" fill="currentColor" fill-opacity="0.4"/>
+
+              <!-- Saídas / APIs / Dispositivos -->
+              <path d="M248 86H276" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.85"/>
+              <path d="M248 124H276" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+              <rect x="276" y="48" width="62" height="58" rx="7" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.8"/>
+              <rect x="288" y="64" width="38" height="8" rx="2" fill="currentColor" fill-opacity="0.75"/>
+              <rect x="288" y="80" width="26" height="8" rx="2" fill="currentColor" fill-opacity="0.35"/>
+
+              <rect x="276" y="118" width="62" height="44" rx="7" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.8"/>
+              <circle cx="294" cy="140" r="8" fill="currentColor" fill-opacity="0.35"/>
+              <rect x="308" y="136" width="20" height="8" rx="2" fill="currentColor" fill-opacity="0.7"/>
+            </svg>
+          </div>
+
+          <div class="blueprint-caption">
+            <p class="blueprint-title" id="blueprintTitle">Site sob medida</p>
+            <p class="blueprint-desc" id="blueprintDesc">
+              Páginas institucionais, landing pages de captação ou vitrines digitais rápidas e prontas para converter visitantes.
+            </p>
+          </div>
+        </div>
+
+        <footer class="studio-footer">
+          <p>Atendimento direto pelo WhatsApp, sem fila de robôs. Retorno em até 1 dia útil.</p>
+        </footer>
+      </div>
+    </aside>
+
+    <!-- Coluna direita: formulário limpo e focado -->
+    <main class="form-panel">
+      <div class="form-container">
+        <!-- Estado padrão: formulário -->
+        <form id="projectForm" class="brief-form" novalidate>
+          <header class="form-header">
+            <h2>Conte o que você quer criar</h2>
+            <p>Preencha as informações abaixo para entendermos sua ideia e entrarmos em contato.</p>
+          </header>
+
+          <!-- Etapa 1: Tipo de projeto -->
+          <fieldset class="field-group" id="projectTypeGroup">
+            <legend class="field-label">O que você quer criar?</legend>
+            <div class="type-grid" role="radiogroup" aria-label="Tipo de projeto">
+              <label class="type-option">
+                <input type="radio" name="projectType" value="site" checked>
+                <span class="type-card">
+                  <span class="type-top">
+                    <span class="type-name">Site</span>
+                    <span class="type-indicator" aria-hidden="true"></span>
+                  </span>
+                  <span class="type-hint">Institucional, portfólio ou página de vendas</span>
+                </span>
+              </label>
+
+              <label class="type-option">
+                <input type="radio" name="projectType" value="sistema">
+                <span class="type-card">
+                  <span class="type-top">
+                    <span class="type-name">Sistema</span>
+                    <span class="type-indicator" aria-hidden="true"></span>
+                  </span>
+                  <span class="type-hint">Gestão interna, painel web, agenda ou portal</span>
+                </span>
+              </label>
+
+              <label class="type-option">
+                <input type="radio" name="projectType" value="software">
+                <span class="type-card">
+                  <span class="type-top">
+                    <span class="type-name">Software</span>
+                    <span class="type-indicator" aria-hidden="true"></span>
+                  </span>
+                  <span class="type-hint">Produto digital, aplicativo ou automação sob medida</span>
+                </span>
+              </label>
+            </div>
+            <p class="field-error" id="projectTypeError" role="alert" hidden></p>
+          </fieldset>
+
+          <!-- Etapa 2: Descrição da ideia -->
+          <div class="field-group">
+            <label class="field-label" for="projectDetails">Sobre o que é o seu projeto?</label>
+            <textarea
+              id="projectDetails"
+              name="projectDetails"
+              rows="4"
+              maxlength="1000"
+              placeholder="Ex.: Quero um site para minha clínica odontológica com apresentação dos tratamentos e botão direto para agendamento."
+              required
+            ></textarea>
+            <div class="field-meta">
+              <span class="field-note" id="detailsHint">Não precisa ser técnico — explique com suas palavras o que espera resolver.</span>
+              <span class="char-count" id="charCount" aria-live="polite">0 / 1000</span>
+            </div>
+            <p class="field-error" id="projectDetailsError" role="alert" hidden></p>
+          </div>
+
+          <hr class="section-rule">
+
+          <!-- Etapa 3: Contato no final (Nome + WhatsApp) -->
+          <div class="contact-block">
+            <h3 class="contact-heading">Seus dados para contato</h3>
+
+            <div class="contact-grid">
+              <div class="field-group">
+                <label class="field-label" for="clientName">Seu nome</label>
+                <input
+                  type="text"
+                  id="clientName"
+                  name="clientName"
+                  autocomplete="name"
+                  placeholder="Como podemos chamar você?"
+                  required
+                >
+                <p class="field-error" id="clientNameError" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="clientWhatsapp">Seu WhatsApp</label>
+                <div class="phone-input-wrap">
+                  <span class="phone-prefix" aria-hidden="true">+55</span>
+                  <input
+                    type="tel"
+                    id="clientWhatsapp"
+                    name="clientWhatsapp"
+                    autocomplete="tel-national"
+                    inputmode="numeric"
+                    placeholder="(11) 99999-9999"
+                    maxlength="15"
+                    required
+                  >
+                </div>
+                <p class="field-error" id="clientWhatsappError" role="alert" hidden></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary" id="submitBtn">
+              Enviar pedido de contato
+            </button>
+            <p class="privacy-note">Usamos seu número apenas para conversar sobre este projeto.</p>
+          </div>
+        </form>
+
+        <!-- Estado pós-envio: confirmação clara -->
+        <section id="confirmationView" class="confirmation-view" aria-live="polite" hidden>
+          <div class="confirmation-badge" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12.5L9.5 17L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <h2>Pedido de contato enviado</h2>
+          <p class="confirmation-lead" id="confirmationLead">
+            Recebemos sua solicitação. Vamos chamar você no WhatsApp informado em até 1 dia útil.
+          </p>
+
+          <dl class="summary-list">
+            <div class="summary-row">
+              <dt>Tipo de projeto</dt>
+              <dd id="summaryType">—</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Resumo da ideia</dt>
+              <dd id="summaryDetails">—</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Nome</dt>
+              <dd id="summaryName">—</dd>
+            </div>
+            <div class="summary-row">
+              <dt>WhatsApp</dt>
+              <dd id="summaryWhatsapp">—</dd>
+            </div>
+          </dl>
+
+          <div class="confirmation-actions">
+            <a id="whatsappDirectLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+              Enviar resumo pelo WhatsApp agora
+            </a>
+            <button type="button" class="btn-secondary" id="newRequestBtn">
+              Fazer outra solicitação
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
